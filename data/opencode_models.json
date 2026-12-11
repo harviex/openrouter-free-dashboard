@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 16:48:48 UTC",
+  "last_updated": "2026-12-11 17:01:27 UTC",
   "source": "https://opencode.ai/inference/v1/models",
   "usage_source": "https://opencode.ai/data/",
   "criteria": "cost.text.input.price==0 AND cost.text.output.price==0 in public inference/v1/models (deprecated/private already excluded by OpenCode)",
