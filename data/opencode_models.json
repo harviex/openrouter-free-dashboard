@@ -1,0 +1,353 @@
+{
+  "last_updated": "2026-12-11 16:48:48 UTC",
+  "source": "https://opencode.ai/inference/v1/models",
+  "usage_source": "https://opencode.ai/data/",
+  "criteria": "cost.text.input.price==0 AND cost.text.output.price==0 in public inference/v1/models (deprecated/private already excluded by OpenCode)",
+  "models": [
+    {
+      "id": "big-pickle",
+      "name": "Big Pickle",
+      "family": "big-pickle",
+      "owned_by": "opencode",
+      "release_date": "2025-10-17",
+      "context_length": 200000,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true
+        },
+        "structured_output": true,
+        "temperature": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "0B",
+      "usage_raw": 0.0
+    },
+    {
+      "id": "mimo-v2.6-flash-free",
+      "name": "MiMo-V2.6-Flash Free",
+      "family": "mimo-flash-free",
+      "owned_by": "opencode",
+      "release_date": "2026-09-22",
+      "context_length": 200000,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true
+        },
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": true,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "3.2T",
+      "usage_raw": 3200000000000.0
+    },
+    {
+      "id": "deepseek-v4.1-flash-free",
+      "name": "DeepSeek V4.1 Flash Free",
+      "family": "deepseek-flash-free",
+      "owned_by": "opencode",
+      "release_date": "2026-10-17",
+      "context_length": 200000,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "toggle": true,
+          "effort": [
+            "low",
+            "high",
+            "max"
+          ]
+        },
+        "structured_output": true,
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": true,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "203T",
+      "usage_raw": 203000000000000.0
+    },
+    {
+      "id": "iceman-free",
+      "name": "Iceman Free",
+      "family": "",
+      "owned_by": "opencode",
+      "release_date": "2026-11-06",
+      "context_length": 262144,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true
+        },
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "3.2T",
+      "usage_raw": 3200000000000.0
+    },
+    {
+      "id": "nemotron-3.5-super-vl-free",
+      "name": "Nemotron 3.5 Super VL Free",
+      "family": "nemotron-super-free",
+      "owned_by": "opencode",
+      "release_date": "2026-10-15",
+      "context_length": 1048576,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        },
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "1.3T",
+      "usage_raw": 1300000000000.0
+    },
+    {
+      "id": "jev-1.13-free",
+      "name": "Jev 1.13 Free",
+      "family": "jev-free",
+      "owned_by": "opencode",
+      "release_date": "2026-09-15",
+      "context_length": 64000,
+      "capabilities": {
+        "tools": {
+          "supported": false
+        },
+        "reasoning": {
+          "supported": false
+        },
+        "structured_output": true,
+        "temperature": false,
+        "top_p": false,
+        "top_k": false,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "0B",
+      "usage_raw": 0.0
+    },
+    {
+      "id": "nemotron-3.5-lightning-free",
+      "name": "Nemotron 3.5 Lightning Free",
+      "family": "nemotron-lightning-free",
+      "owned_by": "opencode",
+      "release_date": "2026-08-11",
+      "context_length": 262144,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true
+        },
+        "structured_output": true,
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "1.1T",
+      "usage_raw": 1100000000000.0
+    },
+    {
+      "id": "hy4-flash-free",
+      "name": "Hy4 flash Free",
+      "family": "hy-flash-free",
+      "owned_by": "opencode",
+      "release_date": "2026-11-16",
+      "context_length": 1048576,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "none",
+            "high"
+          ]
+        },
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "9.7T",
+      "usage_raw": 9700000000000.0
+    },
+    {
+      "id": "seaglass-alpha-free",
+      "name": "Seaglass Alpha Free",
+      "family": "",
+      "owned_by": "opencode",
+      "release_date": "2026-11-26",
+      "context_length": 1048576,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "temperature": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "6.3T",
+      "usage_raw": 6300000000000.0
+    },
+    {
+      "id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 Free",
+      "family": "subq-savant",
+      "owned_by": "opencode",
+      "release_date": "2026-12-04",
+      "context_length": 4194304,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "default": {
+            "type": "effort",
+            "value": "high"
+          },
+          "effort": [
+            "low",
+            "high",
+            "max"
+          ]
+        },
+        "cache": {
+          "implicit": true
+        },
+        "structured_output": true,
+        "temperature": false,
+        "top_p": true,
+        "top_k": false,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "22T",
+      "usage_raw": 22000000000000.0
+    },
+    {
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "family": "muse-ember-free",
+      "owned_by": "opencode",
+      "release_date": "2026-12-08",
+      "context_length": 1048576,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "structured_output": true,
+        "temperature": true,
+        "top_p": true,
+        "top_k": false,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "15T",
+      "usage_raw": 15000000000000.0
+    },
+    {
+      "id": "flint-v1.1-free",
+      "name": "Flint 1.1 Free",
+      "family": "flint-free",
+      "owned_by": "opencode",
+      "release_date": "2026-12-02",
+      "context_length": 262144,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true
+        },
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "0B",
+      "usage_raw": 0.0
+    }
+  ]
+}
