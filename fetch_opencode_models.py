@@ -17,6 +17,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 
 REPO = os.path.dirname(os.path.abspath(__file__))
@@ -26,15 +27,20 @@ DATA_URL = "https://opencode.ai/data/"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 
 
-def curl(url, timeout=60):
-    r = subprocess.run(
-        ["curl", "-s", "-L", "--connect-timeout", "20", "--max-time", str(timeout),
-         "-H", "User-Agent: " + UA, url],
-        capture_output=True, text=True, timeout=timeout + 15,
-    )
-    if r.returncode != 0:
-        raise RuntimeError("curl failed for %s: %s" % (url, r.stderr.strip()))
-    return r.stdout
+def curl(url, timeout=60, retries=3):
+    last = ""
+    for attempt in range(retries):
+        r = subprocess.run(
+            ["curl", "-s", "-L", "--connect-timeout", "20", "--max-time", str(timeout),
+             "-H", "User-Agent: " + UA, url],
+            capture_output=True, text=True, timeout=timeout + 15,
+        )
+        if r.returncode == 0 and r.stdout.strip():
+            return r.stdout
+        last = "rc=%s stderr=%s" % (r.returncode, r.stderr.strip())
+        if attempt < retries - 1:
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError("curl failed for %s after %d tries: %s" % (url, retries, last))
 
 
 def price(cost, path):
