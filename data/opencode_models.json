@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 05:04:35 UTC",
+  "last_updated": "2026-12-20 05:02:08 UTC",
   "source": "https://opencode.ai/inference/v1/models",
   "usage_source": "https://opencode.ai/data/",
   "criteria": "cost.text.input.price==0 AND cost.text.output.price==0 in public inference/v1/models (deprecated/private already excluded by OpenCode)",
@@ -50,8 +50,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "2.8T",
-      "usage_raw": 2800000000000.0
+      "usage_volume": "2.7T",
+      "usage_raw": 2700000000000.0
     },
     {
       "id": "deepseek-v4.1-flash-free",
@@ -82,8 +82,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "205T",
-      "usage_raw": 205000000000000.0
+      "usage_volume": "228T",
+      "usage_raw": 228000000000000.0
     },
     {
       "id": "iceman-free",
@@ -104,8 +104,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "3.1T",
-      "usage_raw": 3100000000000.0
+      "usage_volume": "3.6T",
+      "usage_raw": 3600000000000.0
     },
     {
       "id": "nemotron-3.5-super-vl-free",
@@ -218,8 +218,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "8.2T",
-      "usage_raw": 8199999999999.999
+      "usage_volume": "8.8T",
+      "usage_raw": 8800000000000.0
     },
     {
       "id": "subq-savant-1.4-free",
@@ -256,8 +256,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "36T",
-      "usage_raw": 36000000000000.0
+      "usage_volume": "40T",
+      "usage_raw": 40000000000000.0
     },
     {
       "id": "muse-ember-1.1-free",
@@ -290,8 +290,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "34T",
-      "usage_raw": 34000000000000.0
+      "usage_volume": "25T",
+      "usage_raw": 25000000000000.0
     },
     {
       "id": "flint-v1.1-free",
@@ -315,8 +315,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "429B",
-      "usage_raw": 429000000000.0
+      "usage_volume": "459B",
+      "usage_raw": 459000000000.0
     }
   ]
 }
