@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 05:02:40 UTC",
+  "last_updated": "2026-12-23 05:03:16 UTC",
   "source": "https://opencode.ai/inference/v1/models",
   "usage_source": "https://opencode.ai/data/",
   "criteria": "cost.text.input.price==0 AND cost.text.output.price==0 in public inference/v1/models (deprecated/private already excluded by OpenCode)",
@@ -50,8 +50,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "2.7T",
-      "usage_raw": 2700000000000.0
+      "usage_volume": "2.5T",
+      "usage_raw": 2500000000000.0
     },
     {
       "id": "deepseek-v4.1-flash-free",
@@ -82,8 +82,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "228T",
-      "usage_raw": 228000000000000.0
+      "usage_volume": "249T",
+      "usage_raw": 249000000000000.0
     },
     {
       "id": "iceman-free",
@@ -104,8 +104,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "3.6T",
-      "usage_raw": 3600000000000.0
+      "usage_volume": "3.4T",
+      "usage_raw": 3400000000000.0
     },
     {
       "id": "nemotron-3.5-super-vl-free",
@@ -137,8 +137,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "1.1T",
-      "usage_raw": 1100000000000.0
+      "usage_volume": "917B",
+      "usage_raw": 917000000000.0
     },
     {
       "id": "jev-1.13-free",
@@ -189,8 +189,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "1.0T",
-      "usage_raw": 1000000000000.0
+      "usage_volume": "1.1T",
+      "usage_raw": 1100000000000.0
     },
     {
       "id": "hy4-flash-free",
@@ -218,8 +218,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "8.8T",
-      "usage_raw": 8800000000000.0
+      "usage_volume": "9.2T",
+      "usage_raw": 9200000000000.0
     },
     {
       "id": "subq-savant-1.4-free",
@@ -256,8 +256,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "40T",
-      "usage_raw": 40000000000000.0
+      "usage_volume": "48T",
+      "usage_raw": 48000000000000.0
     },
     {
       "id": "muse-ember-1.1-free",
@@ -290,8 +290,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "25T",
-      "usage_raw": 25000000000000.0
+      "usage_volume": "15T",
+      "usage_raw": 15000000000000.0
     },
     {
       "id": "flint-v1.1-free",
@@ -315,8 +315,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "459B",
-      "usage_raw": 459000000000.0
+      "usage_volume": "498B",
+      "usage_raw": 498000000000.0
     }
   ]
 }
