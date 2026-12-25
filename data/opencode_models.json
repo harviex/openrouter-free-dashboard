@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 05:01:59 UTC",
+  "last_updated": "2026-12-25 05:00:23 UTC",
   "source": "https://opencode.ai/inference/v1/models",
   "usage_source": "https://opencode.ai/data/",
   "criteria": "cost.text.input.price==0 AND cost.text.output.price==0 in public inference/v1/models (deprecated/private already excluded by OpenCode)",
@@ -50,8 +50,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "2.5T",
-      "usage_raw": 2500000000000.0
+      "usage_volume": "2.4T",
+      "usage_raw": 2400000000000.0
     },
     {
       "id": "deepseek-v4.1-flash-free",
@@ -82,8 +82,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "253T",
-      "usage_raw": 253000000000000.0
+      "usage_volume": "255T",
+      "usage_raw": 255000000000000.0
     },
     {
       "id": "iceman-free",
@@ -104,8 +104,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "3.3T",
-      "usage_raw": 3300000000000.0
+      "usage_volume": "3.1T",
+      "usage_raw": 3100000000000.0
     },
     {
       "id": "nemotron-3.5-super-vl-free",
@@ -189,8 +189,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "1.1T",
-      "usage_raw": 1100000000000.0
+      "usage_volume": "1.2T",
+      "usage_raw": 1200000000000.0
     },
     {
       "id": "hy4-flash-free",
@@ -218,8 +218,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "9.6T",
-      "usage_raw": 9600000000000.0
+      "usage_volume": "7.9T",
+      "usage_raw": 7900000000000.0
     },
     {
       "id": "muse-ember-1.1-free",
@@ -277,8 +277,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "517B",
-      "usage_raw": 517000000000.0
+      "usage_volume": "586B",
+      "usage_raw": 586000000000.0
     }
   ]
 }
