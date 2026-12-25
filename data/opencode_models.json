@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 05:03:16 UTC",
+  "last_updated": "2026-12-24 05:01:59 UTC",
   "source": "https://opencode.ai/inference/v1/models",
   "usage_source": "https://opencode.ai/data/",
   "criteria": "cost.text.input.price==0 AND cost.text.output.price==0 in public inference/v1/models (deprecated/private already excluded by OpenCode)",
@@ -82,8 +82,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "249T",
-      "usage_raw": 249000000000000.0
+      "usage_volume": "253T",
+      "usage_raw": 253000000000000.0
     },
     {
       "id": "iceman-free",
@@ -104,8 +104,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "3.4T",
-      "usage_raw": 3400000000000.0
+      "usage_volume": "3.3T",
+      "usage_raw": 3300000000000.0
     },
     {
       "id": "nemotron-3.5-super-vl-free",
@@ -137,8 +137,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "917B",
-      "usage_raw": 917000000000.0
+      "usage_volume": "867B",
+      "usage_raw": 867000000000.0
     },
     {
       "id": "jev-1.13-free",
@@ -194,7 +194,7 @@
     },
     {
       "id": "hy4-flash-free",
-      "name": "Hy4 flash Free",
+      "name": "Hy4.1 flash Free",
       "family": "hy-flash-free",
       "owned_by": "opencode",
       "release_date": "2026-11-16",
@@ -218,46 +218,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "9.2T",
-      "usage_raw": 9200000000000.0
-    },
-    {
-      "id": "subq-savant-1.4-free",
-      "name": "SubQ Savant 1.4 Free",
-      "family": "subq-savant",
-      "owned_by": "opencode",
-      "release_date": "2026-12-04",
-      "context_length": 4194304,
-      "capabilities": {
-        "tools": {
-          "supported": true
-        },
-        "reasoning": {
-          "supported": true,
-          "default": {
-            "type": "effort",
-            "value": "high"
-          },
-          "effort": [
-            "low",
-            "high",
-            "max"
-          ]
-        },
-        "cache": {
-          "implicit": true
-        },
-        "structured_output": true,
-        "temperature": false,
-        "top_p": true,
-        "top_k": false,
-        "system_updates": false,
-        "effort_updates": false
-      },
-      "source": "opencode",
-      "usable": true,
-      "usage_volume": "48T",
-      "usage_raw": 48000000000000.0
+      "usage_volume": "9.6T",
+      "usage_raw": 9600000000000.0
     },
     {
       "id": "muse-ember-1.1-free",
@@ -315,8 +277,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "498B",
-      "usage_raw": 498000000000.0
+      "usage_volume": "517B",
+      "usage_raw": 517000000000.0
     }
   ]
 }
