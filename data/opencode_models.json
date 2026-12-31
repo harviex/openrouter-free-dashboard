@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 05:01:25 UTC",
+  "last_updated": "2026-12-31 05:01:43 UTC",
   "source": "https://opencode.ai/inference/v1/models",
   "usage_source": "https://opencode.ai/data/",
   "criteria": "cost.text.input.price==0 AND cost.text.output.price==0 in public inference/v1/models (deprecated/private already excluded by OpenCode)",
@@ -82,8 +82,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "256T",
-      "usage_raw": 256000000000000.0
+      "usage_volume": "267T",
+      "usage_raw": 267000000000000.0
     },
     {
       "id": "iceman-free",
@@ -104,8 +104,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "2.9T",
-      "usage_raw": 2900000000000.0
+      "usage_volume": "3.0T",
+      "usage_raw": 3000000000000.0
     },
     {
       "id": "nemotron-3.5-super-vl-free",
@@ -218,8 +218,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "2.0T",
-      "usage_raw": 2000000000000.0
+      "usage_volume": "0B",
+      "usage_raw": 0.0
     },
     {
       "id": "muse-ember-1.1-free",
@@ -252,8 +252,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "15T",
-      "usage_raw": 15000000000000.0
+      "usage_volume": "16T",
+      "usage_raw": 16000000000000.0
     },
     {
       "id": "flint-v1.1-free",
@@ -277,8 +277,39 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "731B",
-      "usage_raw": 731000000000.0
+      "usage_volume": "724B",
+      "usage_raw": 724000000000.0
+    },
+    {
+      "id": "crux-alpha-free",
+      "name": "Crux-Alpha Free",
+      "family": "",
+      "owned_by": "opencode",
+      "release_date": "2026-12-30",
+      "context_length": 1048576,
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "temperature": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "source": "opencode",
+      "usable": true,
+      "usage_volume": "0B",
+      "usage_raw": 0.0
     }
   ]
 }
