@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 05:01:43 UTC",
+  "last_updated": "2027-01-01 05:01:42 UTC",
   "source": "https://opencode.ai/inference/v1/models",
   "usage_source": "https://opencode.ai/data/",
   "criteria": "cost.text.input.price==0 AND cost.text.output.price==0 in public inference/v1/models (deprecated/private already excluded by OpenCode)",
@@ -50,8 +50,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "2.0T",
-      "usage_raw": 2000000000000.0
+      "usage_volume": "2.1T",
+      "usage_raw": 2100000000000.0
     },
     {
       "id": "deepseek-v4.1-flash-free",
@@ -189,8 +189,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "1.3T",
-      "usage_raw": 1300000000000.0
+      "usage_volume": "1.2T",
+      "usage_raw": 1200000000000.0
     },
     {
       "id": "hy4-flash-free",
@@ -277,8 +277,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "724B",
-      "usage_raw": 724000000000.0
+      "usage_volume": "696B",
+      "usage_raw": 696000000000.0
     },
     {
       "id": "crux-alpha-free",
@@ -308,8 +308,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "0B",
-      "usage_raw": 0.0
+      "usage_volume": "808B",
+      "usage_raw": 808000000000.0
     }
   ]
 }
