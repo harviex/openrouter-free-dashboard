@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 05:01:42 UTC",
+  "last_updated": "2027-01-02 05:04:18 UTC",
   "source": "https://opencode.ai/inference/v1/models",
   "usage_source": "https://opencode.ai/data/",
   "criteria": "cost.text.input.price==0 AND cost.text.output.price==0 in public inference/v1/models (deprecated/private already excluded by OpenCode)",
@@ -82,8 +82,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "267T",
-      "usage_raw": 267000000000000.0
+      "usage_volume": "265T",
+      "usage_raw": 265000000000000.0
     },
     {
       "id": "iceman-free",
@@ -277,8 +277,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "696B",
-      "usage_raw": 696000000000.0
+      "usage_volume": "671B",
+      "usage_raw": 671000000000.0
     },
     {
       "id": "crux-alpha-free",
@@ -308,8 +308,8 @@
       },
       "source": "opencode",
       "usable": true,
-      "usage_volume": "808B",
-      "usage_raw": 808000000000.0
+      "usage_volume": "1.3T",
+      "usage_raw": 1300000000000.0
     }
   ]
 }
